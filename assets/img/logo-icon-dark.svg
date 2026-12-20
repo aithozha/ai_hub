@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF00CC"/>
+      <stop offset="100%" stop-color="#7A00FF"/>
+    </linearGradient>
+    <linearGradient id="swooshGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF00CC"/>
+      <stop offset="100%" stop-color="#7A00FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer ring -->
+  <circle cx="100" cy="100" r="96" fill="none" stroke="url(#ringGrad)" stroke-width="6"/>
+  <!-- background -->
+  <circle cx="100" cy="100" r="90" fill="#0B0B0F"/>
+
+  <!-- swoosh orbit -->
+  <path d="M 40 60 Q 100 10 165 55" fill="none" stroke="url(#swooshGrad)" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- AI text -->
+  <text x="100" y="98" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-style="italic" font-size="58" fill="#FFFFFF">AI</text>
+
+  <!-- divider dots + play icon -->
+  <line x1="55" y1="140" x2="85" y2="140" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+  <polygon points="100,133 100,147 112,140" fill="#FF00CC"/>
+  <line x1="118" y1="140" x2="148" y2="140" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+</svg>
