@@ -1,24 +1,40 @@
-# AI Thozha — 365 Days of AI
+# AI Thozha
 
-Daily AI/ML learning newsletter and web archive, published by **AI Thozha**.
+A place to learn, explore and build in tech — AI, machine learning, coding, cloud and more.
 
 - 🌐 Site: https://aithozha.github.io/ai_hub/
-- 📧 Newsletter: one email a day, 7 mini-lessons (Classical ML, Deep Learning, Computer Vision, GenAI/LLM, RAG, AI Agents, MLOps & Cloud) + a weekday special + word of the day
-- 📸 Instagram: same content as a daily carousel, @ai.thozha
+- 📸 Instagram: https://www.instagram.com/ai.thozha/
+- ▶️ YouTube: https://www.youtube.com/@aithozha
+
+## Adding content
+
+Everything on the home page is driven by two lists near the bottom of `index.html`
+(look for `SITE CONTENT`). Add new entries at the **top** of each list (newest first);
+cards, pagination (max 2 rows per page) and search update automatically.
+
+```js
+const BLOGS = [
+  { day: 2, title: "…", desc: "…", date: "Dec 2, 2026", read: "15 min read", url: "days/day2.html" },
+  { day: 1, title: "…", desc: "…", date: "Dec 1, 2026", read: "15 min read", url: "days/day1.html" },
+];
+const PROJECTS = [
+  { title: "…", desc: "…", tags: ["Python", "YOLO"], url: "projects/name.html" },
+];
+```
+
+Projects are numbered automatically (oldest = Project 01).
 
 ## Repo layout
 
 ```
-index.html        → site home page (archive of all days, newsletter signup)
-days/              → one HTML page per published day (days/day1.html, days/day2.html, …)
-assets/
-  fonts/           → Poppins etc. used by the carousel builder and site
-  img/             → logo, mascots, shared images
-  css/             → shared stylesheet(s) for the site
-research/           → research_dayN.md notes (sources used for each day), kept for reference
-newsletters/        → the raw emailed HTML per day, kept for reference/audit
+index.html        → home page (Blogs + Projects, search, light/dark theme)
+days/             → one HTML page per daily blog post
+assets/img/       → logo-light.png / logo-dark.png (swap with the theme)
+assets/css, fonts → shared styles / fonts (when needed)
+research/         → research notes behind each post
+newsletters/      → the emailed HTML for each day (archive)
 ```
 
-## Status
+## Not wired up yet
 
-Site scaffold only — days are added as they're built and reviewed.
+- Newsletter sign-up shows a "coming soon" message until an email provider is connected.
